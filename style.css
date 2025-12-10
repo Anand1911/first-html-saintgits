@@ -1,0 +1,31 @@
+*{
+    margin:10px;
+    padding:0;
+    box-sizing: border-box;
+
+}
+body{
+    font-family: "Bitcount Prop Single", system-ui;
+}
+h1{
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+.sub-test{
+    text-decoration: underline;
+    font-weight: ilatics;
+    text-align: center;
+    color: crimson;
+}
+
+#main-para{
+    line-height:1.7 ;
+    font-size: 24px;
+}
+
+img{
+    border-radius: 25px;
+}
+nav ul{
+    display:flex;
+}
